@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Astro
+dist/
+.astro/
+
+# Vite (Astro dev / preview)
+.vite/
+
+# Wrangler / Miniflare (local dev state, caches — never commit)
+.wrangler/
+
+# Cloudflare: local secrets for `wrangler dev` / Pages
+.dev.vars
+.dev.vars.*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs & package-manager noise
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors (JetBrains; .vscode is kept in-repo)
+.idea/
